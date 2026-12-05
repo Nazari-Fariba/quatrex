@@ -304,7 +304,7 @@ def _reorder_atoms(
     # repetition to match the origin cell
     shifted_atom_coordinates = atom_coordinates[
         atom_indices, :
-    ] - lattice_vectors @ np.array(index)
+    ] - np.array(index) @ lattice_vectors
 
     test_atomic_species = atomic_species[atom_indices]
 
